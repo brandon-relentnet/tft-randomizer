@@ -1,0 +1,602 @@
+[
+  {
+    "id": "tft16_tristana",
+    "name": "Tristana",
+    "cost": 2,
+    "image": "TFT16_Tristana_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_lulu",
+    "name": "Lulu",
+    "cost": 1,
+    "image": "TFT16_Lulu_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_teemo",
+    "name": "Teemo",
+    "cost": 2,
+    "image": "TFT16_Teemo_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_rumble",
+    "name": "Rumble",
+    "cost": 1,
+    "image": "TFT16_Rumble_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_nautilus",
+    "name": "Nautilus",
+    "cost": 3,
+    "image": "TFT16_Nautilus_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_twistedfate",
+    "name": "Twisted Fate",
+    "cost": 2,
+    "image": "TFT16_TwistedFate_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_gangplank",
+    "name": "Gangplank",
+    "cost": 3,
+    "image": "TFT16_Gangplank_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_illaoi",
+    "name": "Illaoi",
+    "cost": 1,
+    "image": "TFT16_Illaoi_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_missfortune",
+    "name": "Miss Fortune",
+    "cost": 4,
+    "image": "TFT16_MissFortune_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_sion",
+    "name": "Sion",
+    "cost": 2,
+    "image": "TFT16_Sion_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_briar",
+    "name": "Briar",
+    "cost": 1,
+    "image": "TFT16_Briar_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_draven",
+    "name": "Draven",
+    "cost": 3,
+    "image": "TFT16_Draven_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_ambessa",
+    "name": "Ambessa",
+    "cost": 4,
+    "image": "TFT16_Ambessa_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_zoe",
+    "name": "Zoe",
+    "cost": 3,
+    "image": "TFT16_Zoe_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_leona",
+    "name": "Leona",
+    "cost": 3,
+    "image": "TFT16_Leona_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_aphelios",
+    "name": "Aphelios",
+    "cost": 2,
+    "image": "TFT16_Aphelios_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_taric",
+    "name": "Taric",
+    "cost": 4,
+    "image": "TFT16_Taric_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_jarvaniv",
+    "name": "Jarvan IV",
+    "cost": 1,
+    "image": "TFT16_JarvanIV_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_sona",
+    "name": "Sona",
+    "cost": 1,
+    "image": "TFT16_Sona_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_garen",
+    "name": "Garen",
+    "cost": 4,
+    "image": "TFT16_Garen_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_lux",
+    "name": "Lux",
+    "cost": 4,
+    "image": "TFT16_Lux_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_anivia",
+    "name": "Anivia",
+    "cost": 1,
+    "image": "TFT16_Anivia_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_ashe",
+    "name": "Ashe",
+    "cost": 2,
+    "image": "TFT16_Ashe_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_braum",
+    "name": "Braum",
+    "cost": 4,
+    "image": "TFT16_Braum_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_lissandra",
+    "name": "Lissandra",
+    "cost": 4,
+    "image": "TFT16_Lissandra_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_milio",
+    "name": "Milio",
+    "cost": 3,
+    "image": "TFT16_Milio_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_neeko",
+    "name": "Neeko",
+    "cost": 2,
+    "image": "TFT16_Neeko_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_jinx",
+    "name": "Jinx",
+    "cost": 3,
+    "image": "TFT16_Jinx_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_caitlyn",
+    "name": "Caitlyn",
+    "cost": 1,
+    "image": "TFT16_Caitlyn_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_vi",
+    "name": "Vi",
+    "cost": 2,
+    "image": "TFT16_Vi_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_seraphine",
+    "name": "Seraphine",
+    "cost": 4,
+    "image": "TFT16_Seraphine_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_yasuo",
+    "name": "Yasuo",
+    "cost": 2,
+    "image": "TFT16_Yasuo_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_ahri",
+    "name": "Ahri",
+    "cost": 3,
+    "image": "TFT16_Ahri_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_wukong",
+    "name": "Wukong",
+    "cost": 4,
+    "image": "TFT16_Wukong_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_shen",
+    "name": "Shen",
+    "cost": 1,
+    "image": "TFT16_Shen_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_malzahar",
+    "name": "Malzahar",
+    "cost": 3,
+    "image": "TFT16_Malzahar_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_reksai",
+    "name": "Rek'Sai",
+    "cost": 2,
+    "image": "TFT16_RekSai_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_chogath",
+    "name": "Cho'Gath",
+    "cost": 2,
+    "image": "TFT16_ChoGath_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_kogmaw",
+    "name": "Kog'Maw",
+    "cost": 1,
+    "image": "TFT16_KogMaw_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_annie",
+    "name": "Annie",
+    "cost": 5,
+    "image": "TFT16_Annie_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_ornn",
+    "name": "Ornn",
+    "cost": 5,
+    "image": "TFT16_Ornn_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_kindred",
+    "name": "Kindred",
+    "cost": 5,
+    "image": "TFT16_Kindred_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_azir",
+    "name": "Azir",
+    "cost": 5,
+    "image": "TFT16_Azir_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_zilean",
+    "name": "Zilean",
+    "cost": 5,
+    "image": "TFT16_Zilean_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_fiddlesticks",
+    "name": "Fiddlesticks",
+    "cost": 5,
+    "image": "TFT16_Fiddlesticks_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_shyvana",
+    "name": "Shyvana",
+    "cost": 5,
+    "image": "TFT16_Shyvana_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_galio",
+    "name": "Galio",
+    "cost": 5,
+    "image": "TFT16_Galio_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_tahmkench",
+    "name": "Tahm Kench",
+    "cost": 5,
+    "image": "TFT16_TahmKench_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_sejuani",
+    "name": "Sejuani",
+    "cost": 3,
+    "image": "TFT16_Sejuani_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_sett",
+    "name": "Sett",
+    "cost": 5,
+    "image": "TFT16_Sett_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_brock",
+    "name": "Brock",
+    "cost": 5,
+    "image": "TFT16_Brock_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_thex",
+    "name": "T-Hex",
+    "cost": 5,
+    "image": "TFT16_THex.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_belveth",
+    "name": "Bel'Veth",
+    "cost": 4,
+    "image": "TFT16_BelVeth_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_singed",
+    "name": "Singed",
+    "cost": 4,
+    "image": "TFT16_Singed_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_aurelionsol",
+    "name": "Aurelion Sol",
+    "cost": 5,
+    "image": "TFT16_AurelionSol_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_veigar",
+    "name": "Veigar",
+    "cost": 4,
+    "image": "TFT16_Veigar_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_baronnashor",
+    "name": "Baron Nashor",
+    "cost": 5,
+    "image": "TFT16_BaronNashor_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_darius",
+    "name": "Darius",
+    "cost": 3,
+    "image": "TFT16_Darius_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_yone",
+    "name": "Yone",
+    "cost": 4,
+    "image": "TFT16_Yone_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_warwick",
+    "name": "Warwick",
+    "cost": 4,
+    "image": "TFT16_Warwick_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_fizz",
+    "name": "Fizz",
+    "cost": 4,
+    "image": "TFT16_Fizz_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_poppy",
+    "name": "Poppy ",
+    "cost": 2,
+    "image": "TFT16_Poppy_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_kennen",
+    "name": "Kennen ",
+    "cost": 3,
+    "image": "TFT16_Kennen_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_ziggs",
+    "name": "Ziggs ",
+    "cost": 5,
+    "image": "TFT16_Ziggs_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_aatrox",
+    "name": "Aatrox ",
+    "cost": 5,
+    "image": "TFT16_Aatrox_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_volibear",
+    "name": "Volibear ",
+    "cost": 5,
+    "image": "TFT16_Volibear_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_jhin",
+    "name": "Jhin",
+    "cost": 1,
+    "image": "TFT16_Jhin_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_sylas",
+    "name": "Sylas ",
+    "cost": 5,
+    "image": "TFT16_Sylas_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_ryze",
+    "name": "Ryze ",
+    "cost": 5,
+    "image": "TFT16_Ryze_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_nidalee",
+    "name": "Nidalee ",
+    "cost": 4,
+    "image": "TFT16_Nidalee_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_tryndamere",
+    "name": "Tryndamere ",
+    "cost": 2,
+    "image": "TFT16_Tryndamere_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_riftherald",
+    "name": "Rift Herald ",
+    "cost": 4,
+    "image": "TFT16_RiftHerald_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_mel",
+    "name": "Mel ",
+    "cost": 5,
+    "image": "TFT16_Mel_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_graves",
+    "name": "Graves ",
+    "cost": 2,
+    "image": "TFT16_Graves_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_skarner",
+    "name": "Skarner ",
+    "cost": 4,
+    "image": "TFT16_Skarner_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_diana",
+    "name": "Diana ",
+    "cost": 4,
+    "image": "TFT16_Diana_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_kaisa",
+    "name": "Kai'Sa ",
+    "cost": 4,
+    "image": "TFT16_Kaisa_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_renekton",
+    "name": "Renekton ",
+    "cost": 4,
+    "image": "TFT16_Renekton_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_nasus",
+    "name": "Nasus ",
+    "cost": 4,
+    "image": "TFT16_Nasus_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_xerath",
+    "name": "Xerath ",
+    "cost": 5,
+    "image": "TFT16_Xerath_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_thresh",
+    "name": "Thresh ",
+    "cost": 5,
+    "image": "TFT16_Thresh_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_gwen",
+    "name": "Gwen ",
+    "cost": 3,
+    "image": "TFT16_Gwen_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_kalista",
+    "name": "Kalista ",
+    "cost": 4,
+    "image": "TFT16_Kalista_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_leblanc",
+    "name": "LeBlanc ",
+    "cost": 3,
+    "image": "TFT16_Leblanc_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_viego",
+    "name": "Viego",
+    "cost": 1,
+    "image": "TFT16_Viego_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_ekko",
+    "name": "Ekko",
+    "cost": 2,
+    "image": "TFT16_Ekko_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_bard",
+    "name": "Bard ",
+    "cost": 2,
+    "image": "TFT16_Bard_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_vayne",
+    "name": "Vayne",
+    "cost": 3,
+    "image": "TFT16_Vayne_splash_centered_25.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_yunara",
+    "name": "Yunara",
+    "cost": 4,
+    "image": "TFT16_Yunara_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_swain",
+    "name": "Swain",
+    "cost": 4,
+    "image": "TFT16_Swain_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_xinzhao",
+    "name": "Xin Zhao",
+    "cost": 2,
+    "image": "TFT16_XinZhao_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_yorick",
+    "name": "Yorick ",
+    "cost": 2,
+    "image": "TFT16_Yorick_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_orianna",
+    "name": "Orianna ",
+    "cost": 2,
+    "image": "TFT16_Orianna_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_qiyana",
+    "name": "Qiyana",
+    "cost": 1,
+    "image": "TFT16_Qiyana_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_loris",
+    "name": "Loris",
+    "cost": 3,
+    "image": "TFT16_Loris_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_blitzcrank",
+    "name": "Blitzcrank",
+    "cost": 1,
+    "image": "TFT16_Blitzcrank_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_drmundo",
+    "name": "Dr. Mundo",
+    "cost": 3,
+    "image": "TFT16_DrMundo_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_zaahen",
+    "name": "Zaahen",
+    "cost": 5,
+    "image": "TFT16_Zaahen_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_lucian",
+    "name": "Lucian & Senna",
+    "cost": 5,
+    "image": "TFT16_Lucian_splash_centered_0.TFT_Set16.png"
+  },
+  {
+    "id": "tft16_kobuko",
+    "name": "Kobuko & Yuumi",
+    "cost": 3,
+    "image": "TFT16_Kobuko_splash_centered_0.TFT_Set16.png"
+  }
+]

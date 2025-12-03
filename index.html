@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TFT: The Randomizer's Will</title>
+    <link href="/src/main.css" rel="stylesheet" />
+  </head>
+  <body class="bg-gray-900 p-8 min-h-screen font-sans text-white">
+    <div class="mx-auto max-w-7xl">
+      <h1 class="mb-6 font-extrabold text-indigo-400 text-4xl text-center">
+        TFT: The Randomizer's Will
+      </h1>
+
+      <!-- New message display area -->
+      <div id="message-display" class="mb-4 p-3 rounded-lg text-center hidden"></div>
+
+      <div
+        id="randomizer-section"
+        class="bg-gray-800 shadow-2xl mb-10 p-8 rounded-xl text-center"
+      >
+        <h2 class="mb-4 font-bold text-2xl">THE ORACLE'S CHOICE</h2>
+                            <div
+                            id="spinner-display"
+                            class="bg-gray-700 mx-auto border-4 border-indigo-500 rounded-lg overflow-hidden relative" style="width: 300px; height: 100px;" 
+                          >
+                            <div id="spinner-track" class="absolute inset-y-0 left-0 flex items-center">
+                              <!-- Champion images will be injected here -->
+                            </div>
+                          </div>
+                          </div>
+        <button
+          id="roll-button"
+          class="bg-indigo-600 hover:bg-indigo-700 mt-6 px-8 py-3 rounded-lg font-semibold text-lg transition duration-200"
+        >
+          Roll The Dice (New Game)
+        </button>
+      </div>
+
+      <div
+        id="target-section"
+        class="hidden flex justify-around items-center bg-gray-800 shadow-xl mb-10 p-6 rounded-xl"
+      >
+        <div class="flex flex-col items-center">
+          <p class="mb-2 font-semibold text-yellow-400 text-xl">
+            CURRENT TARGET
+          </p>
+          <div
+            id="target-display"
+            class="bg-gray-700 border-4 border-yellow-500 rounded-full w-32 h-32 overflow-hidden"
+          ></div>
+          <p id="target-name" class="mt-2 font-bold text-lg"></p>
+        </div>
+
+        <div class="flex space-x-6">
+          <button
+            id="top4-button"
+            class="bg-green-600 hover:bg-green-700 px-6 py-3 rounded-lg font-bold text-lg transition duration-200"
+          >
+            TOP 4: CHAMPION IS SAFE! (SUCCESS)
+          </button>
+          <button
+            id="bot4-button"
+            class="bg-red-600 hover:bg-red-700 px-6 py-3 rounded-lg font-bold text-lg transition duration-200"
+          >
+            BOTTOM 4: CHAMPION IS BANNED! (FAILURE)
+          </button>
+        </div>
+      </div>
+
+      <div class="gap-10 grid grid-cols-2">
+        <div class="bg-gray-800 shadow-xl p-6 rounded-xl">
+          <h2 class="mb-4 font-bold text-red-500 text-2xl text-center">
+            PERMANENTLY BANNED (<span id="banned-count">0</span>)
+          </h2>
+          <div id="banned-champs-grid" class="gap-4 grid grid-cols-5"></div>
+        </div>
+
+        <div class="bg-gray-800 shadow-xl p-6 rounded-xl">
+          <h2 class="mb-4 font-bold text-blue-400 text-2xl text-center">
+            SAFE (On Cooldown) (<span id="cooldown-count">0</span>)
+          </h2>
+          <div id="cooldown-champs-grid" class="gap-4 grid grid-cols-5"></div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
